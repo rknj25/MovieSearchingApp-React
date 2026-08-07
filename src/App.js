@@ -7,7 +7,8 @@ const App = () => {
   const [movie,setMovie]=useState([]);
   const ms=async()=>{
     try{
-      const response=await axios.get(`http://www.omdbapi.com/?s=${input}&apikey=9d60b11b`)
+       const response=await axios.get(`http://www.omdbapi.com/?s=${input}&apikey=9d60b11b`)
+      
       setMovie(response.data.Search);
     }
     catch{

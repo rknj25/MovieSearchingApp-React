@@ -1,3 +1,8 @@
+input{
+  margin-top: 20px;
+  margin-left: 40%;
+  margin-bottom: 20px;
+}
 .container{
   width: 100%;
   height: auto;
@@ -7,11 +12,15 @@
   justify-content: space-evenly;
 }
 .child{
+  margin-top: 20px;
   width: 22%;
   height: 300px;
   border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
 }
 .child img{
   width: 100%;
-  height: 150px;
+  height: 200px;
 }
