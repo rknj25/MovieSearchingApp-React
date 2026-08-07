@@ -24,7 +24,7 @@ const App = () => {
           {movie.map((item)=>(
         <div key={item.omdbID} className='child'>
           <p>{item.Title}</p>
-          <img src={item.Poster}/>
+          <img src={item.Poster} alt="Movie Poster"/>
         </div>
       ))}
       </div>
